@@ -216,6 +216,7 @@ padding: 10px;
 }
 
 .sobre{
+    background-color: #5348b43a;
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -234,6 +235,7 @@ padding: 10px;
     color: #8A2BFF;
     font-weight: 400;
     border-bottom: solid 1px;
+    width: 9%;
 }
 
 .sobre .texto h1{
@@ -248,22 +250,40 @@ padding: 10px;
     margin-top: 10px;
     font-size: 25px;
     color: #000;
-    font-weight: 400;
+    font-weight: 500;
     text-align: center;
 }
 .sobre .subtitulo2{
-    margin-top: 12px;
-    padding: 10px;
+    margin-top: 9px;
+    padding: 5px;
     font-size: 18px;
     color: #000;
     font-weight: 600;
 }
-
+.sobre .subtitulo2 img{
+    width: 20px;
+    margin-bottom: -4.5px;
+    margin-right: 5px;
+}
 .sobre img{
     width: 600px;
 }
 
- .rodape{
+.btn3{
+    margin-left: 50%;
+    padding: 10px 20px;
+    background-color: transparent;
+    border: solid 1px #8A2BFF;
+    border-radius: 10px;
+    color: #8A2BFF;
+    cursor: pointer;
+}
+.btn3:hover{
+    background-color: #8A2BFF;
+    color: #fff;
+
+}
+.rodape{
     background-color: #8A2BFF;
     color: #fff;
     display: flex;
